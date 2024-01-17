@@ -1,4 +1,4 @@
-Welcome to the Wiki for the "Odds to Percentage Converter" Firefox extension, specifically designed for Fantasy Premier League (FPL) enthusiasts. This tool, created by [FantasyFootballFirst.co.uk](http://fantasyfootballfirst.co.uk/), enhances the FPL experience by converting betting odds into probabilities. This information assists FPL players in making informed decisions for their fantasy teams.
+Welcome to the Wiki for the "Odds to Percentage Converter" Firefox extension, specifically designed for Fantasy Premier League (FPL) enthusiasts. This tool, created by [FantasyFootballFirst.co.uk](https://fantasyfootballfirst.co.uk/), enhances the FPL experience by converting betting odds into probabilities. This information assists FPL players in making informed decisions for their fantasy teams.
 
 ## Introduction
 The Odds to Percentage Converter is an essential tool for FPL players. Understanding the implied probability behind betting odds can be crucial in making strategic decisions in FPL, such as selecting players or predicting match outcomes. This extension simplifies this process by automatically converting these odds into a more intuitive percentage format.
@@ -10,17 +10,15 @@ Ease of Use: Operates in the background, requiring no manual intervention from t
 Installation
 Follow these steps to install the Odds to Percentage Converter:
 
-Visit the [Firefox Add-ons Store](https://chat.openai.com/c/ecaea093-212e-4728-b626-d933abbeb6c6#) (Link to be added upon availability).
+Visit the [Firefox Add-ons Store](https://addons.mozilla.org/en-US/firefox/)
 Click "Add to Firefox" to install the extension.
 Once installed, the extension automatically starts converting odds to percentages on relevant websites.
-For manual installation instructions, please refer to our [README](https://chat.openai.com/c/ecaea093-212e-4728-b626-d933abbeb6c6#) (Link to the README file on GitHub).
-
+For manual installation instructions, please refer to our [README](https://github.com/fantasyfootballfirst/FPL-Tools/blob/main/README.md) 
 ## Usage
 After installation, the extension identifies decimal odds on FPL-related web pages and converts them into percentages. This feature allows FPL players to quickly grasp the probability of various outcomes, aiding in team selection and strategy.
 
 ## Contributing
-We welcome contributions to enhance the Odds to Percentage Converter. If you have suggestions or want to contribute to the codebase, please see our [contribution guidelines](https://chat.openai.com/c/ecaea093-212e-4728-b626-d933abbeb6c6#) (Link to CONTRIBUTING.md on GitHub).
-
+We welcome contributions to enhance the Odds to Percentage Converter. If you have suggestions or want to contribute to the codebase, please see our [contribution guidelines](https://github.com/fantasyfootballfirst/FPL-Tools/blob/main/CONTRIBUTING.md) 
 ## Support and Feedback
 For support, feedback, or to report a bug, please open an issue on our GitHub repository.
 
@@ -28,7 +26,7 @@ For support, feedback, or to report a bug, please open an issue on our GitHub re
 This project is licensed under the MIT License. For more details, see the LICENSE file.
 
 ## About FantasyFootballFirst.co.uk
-[FantasyFootballFirst.co.uk](http://fantasyfootballfirst.co.uk/) is a premier destination for FPL insights, news, and tools. Our commitment is to provide the FPL community with resources and tools like this extension. Visit our website for more information and resources dedicated to fantasy football.
+[FantasyFootballFirst.co.uk](https://fantasyfootballfirst.co.uk/) is a premier destination for FPL insights, news, and tools. Our commitment is to provide the FPL community with resources and tools like this extension. Visit our website for more information and resources dedicated to fantasy football.
 
 
 
