@@ -1,7 +1,7 @@
 Welcome to the Wiki for the "Odds to Percentage Converter" Firefox extension, specifically designed for Fantasy Premier League (FPL) enthusiasts. This tool, created by [FantasyFootballFirst.co.uk](https://fantasyfootballfirst.co.uk/), enhances the FPL experience by converting betting odds into probabilities. This information assists FPL players in making informed decisions for their fantasy teams.
 
 ## Introduction
-The Odds to Percentage Converter is an essential tool for FPL players. Understanding the implied probability behind betting odds can be crucial in making strategic decisions in FPL, such as selecting players or predicting match outcomes. Following the success of our [clean sheet odds page](https://fantasyfootballfirst.co.uk/clean-sheet-odds/), this extension simplifies this process by automatically converting these odds into a more intuitive percentage format directly in their browser.
+The Odds to Percentage Converter is an essential tool for FPL players. Understanding the implied probability behind betting odds can be crucial in making strategic decisions in FPL, such as selecting players or predicting match outcomes. Following the success of our [clean sheet odds page](https://fantasyfootballfirst.co.uk/clean-sheet-odds/), this extension simplifies the process by automatically converting these odds into a more intuitive percentage format without the need to visit the site.
 
 ## Features
 Automatic Conversion: Seamlessly converts betting odds into percentages directly on web pages.
